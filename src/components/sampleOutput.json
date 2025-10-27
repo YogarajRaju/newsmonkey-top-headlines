@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 17126,
+  "articles": [
+    {
+      "source": {
+        "id": "the-irish-times",
+        "name": "The Irish Times"
+      },
+      "author": null,
+      "title": "Drivers put a brake on Tesla sales,",
+      "description": "Seen & heard: Developers warn on housing policy; Billionaire hotelier’s Heathrow bid; and State urged to act on biogas",
+      "url": "https://www.irishtimes.com/business/2025/06/08/drivers-put-a-brake-on-tesla-sales/",
+      "urlToImage": "https://www.irishtimes.com/resizer/v2/DUEESIAHI4UGFTQA4X65AEC6HM.jpg?smart=true&auth=4fb8fb7ff48f777535dc90f7dd48c21526f0395a30af4ad6ef1e8ed606961235&width=1200&height=630",
+      "publishedAt": "2025-06-08T13:40:13Z",
+      "content": "Irish drivers have put a brake on buying Tesla electric cars, says The Sunday Times.\r\nThe company run by billionaire Elon Musk, whose split with US president, Donald Trump, dominated headlines this w… [+2376 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "seekingalpha.com",
+      "title": "Wall Street Week Ahead",
+      "description": "",
+      "url": "https://biztoc.com/x/d472b8f76aba647a",
+      "urlToImage": "https://biztoc.com/cdn/948/og.png",
+      "publishedAt": "2025-06-08T13:37:19Z",
+      "content": "{ window.open(this.href, '_blank'); }, 200); return false;\"&gt;Why is Trump pressuring the Fed for rate cuts? { window.open(this.href, '_blank'); }, 200); return false;\"&gt;How did BYDs EV price cuts… [+734 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Over 950K weekly downloads at risk in ongoing supply chain attack on Gluestack packages",
+      "description": "A supply chain attack hit NPM, threat actors compromised 16 popular Gluestack packages, affecting 950K+ weekly downloads. Researchers from Aikido Security discovered a new supply chain attack targeted NPM, compromising 16 popular Gluestack ‘react-native-aria’…",
+      "url": "https://securityaffairs.com/178772/malware/over-950k-weekly-downloads-at-risk-in-ongoing-supply-chain-attack-on-gluestack-packages.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/10/npm.png",
+      "publishedAt": "2025-06-08T13:35:00Z",
+      "content": "Over 950K weekly downloads at risk in ongoing supply chain attack on Gluestack packages\r\n | SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 48\r\n | Security Affairs newsletter Round 527 by Pierluigi Paganin… [+170795 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Xataka.com"
+      },
+      "author": "Javier Pastor",
+      "title": "Los fabricantes chinos de móviles ya están pensando en el año 2050. Y por eso mismo no están pensando en móviles",
+      "description": "Era 2021 y Xiaomi se lió la manta a la cabeza. Confirmó que fabricaría coches eléctricos y que invertiría 10.000 millones de dólares en ese proyecto. Seguramente no muchos creyeron que pudiera hacer algo en este mercado, pero tres años después la firma asombr…",
+      "url": "https://www.xataka.com/robotica-e-ia/fabricantes-chinos-moviles-saben-que-eso-no-basta-asi-que-se-han-lanzado-a-fabricar-coches-robots-humanoides",
+      "urlToImage": "https://i.blogs.es/c31256/xiaomi-honor/840_560.jpeg",
+      "publishedAt": "2025-06-08T13:31:49Z",
+      "content": "Era 2021 y Xiaomi se lió la manta a la cabeza. Confirmó que fabricaría coches eléctricos y que invertiría 10.000 millones de dólares en ese proyecto. Seguramente no muchos creyeron que pudiera hacer … [+3195 chars]"
+    }
+  ]
+}
